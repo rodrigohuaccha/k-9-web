@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K-9 Axis | Inicio</title>
+    <link rel="stylesheet" href="css/styles.css">   
+     
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+    }
+
+    header {
+      background: #333;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .promociones, .testimonios, .anuncios {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .promociones h2, .testimonios h2, .anuncios h2 {
+      margin-bottom: 20px;
+      color: #444;
+    }
+
+    .promo-cards {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .promo {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      width: 250px;
+      transition: transform 0.3s;
+    }
+
+    .promo:hover {
+      transform: scale(1.05);
+    }
+
+    .testimonios-container {
+      max-width: 600px;
+      margin: auto;
+      position: relative;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .testimonio {
+      display: none;
+    }
+
+    .testimonio.active {
+      display: block;
+    }
+
+    .anuncios p {
+      background: #333;
+      color: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="registrar.html">Registrarse</a>
+        <a href="iniciosesion.html">Iniciar Sesión</a>
+        <a href="productos.html">Productos</a>
+        <a href="carritos.html">Carrito</a>
+        <a href="localizacion.html">Localización</a>
+        <a href="perfil.html">Perfil</a>
+        
+    </nav>
+    <img src="img/k-9axis.jpg" alt="Logo K-9 Axis" style="width:100px; height:auto; margin-top:10px;">
+    <h1>Bienvenido a K-9 Axis</h1>
+    <p>Collares exclusivos para tu mejor amigo </p>
+  </header>
+  
+
+  <!-- Sección de Promociones -->
+  <section class="promociones">
+    <h2>🔥 Promociones</h2>
+    <div class="promo-cards">
+      <div class="promo">Descuento 20% en collares macho
+        <img src="img/collax.jpg" alt="Promo 1" style="width:100%; border-radius:8px; margin-top:10px;">
+      </div>
+      <div class="promo">2x1 en collares para Hembra
+       <img src="img/collax1.jpg" alt="Promo 2" style="width:100%; border-radius:8px; margin-top:10px;">
+     </div>
+        <div class="promo">Envío gratis en compras mayores a S/120
+         <img src="img/collax2.jpg" alt="Promo 3" style="width:100%; border-radius:8px; margin-top:10px;">
+    </div>
+  </section>
+
+  <!-- Sección de Testimonios -->
+  <section class="testimonios">
+    <h2>💬 Opiniones de Clientes</h2>
+    <div class="testimonios-container">
+      <div class="testimonio active">“Los collares son de excelente calidad, mi perro está feliz.” – María</div>
+      <div class="testimonio">“Muy buen servicio, rápido y confiable.” – José</div>
+      <div class="testimonio">“Me encantaron los diseños, son únicos.” – Ana</div>
+    </div>
+  </section>
+
+  <!-- Sección de Anuncios -->
+  <section class="anuncios">
+    <img src="img/gps.jpg" alt="Logo K-9 Axis" style="width:100px; height:auto; margin-top:10px;">
+    <h2>📢 Anuncio </h2>
+    <p>¡Nuevo stock de collares personalizados disponible ahora!</p>
+  </section>
+
+  <script>
+    // Testimonios en carrusel automático
+    let index = 0;
+    const testimonios = document.querySelectorAll(".testimonio");
+
+    function mostrarTestimonio() {
+      testimonios.forEach(t => t.classList.remove("active"));
+      testimonios[index].classList.add("active");
+      index = (index + 1) % testimonios.length;
+    }
+
+    setInterval(mostrarTestimonio, 4000);
+  </script>
+
+</body>
+</html>
+    <footer>
+        <p>&copy; 2025 k-9-Axis</p>
+    </footer>   

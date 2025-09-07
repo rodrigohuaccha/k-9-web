@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Productos - k-9-Axis</title>
+
+  <!-- ✅ Ruta correcta al CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- ✅ Carga el JS correcto (sin type="module") y con defer -->
+  <script defer src="js/scripts.js"></script>
+</head>
+<body>
+  <header>
+    <img src="img/k-9axis.jpg" alt="Logo de K-9 Axis" class="logo" />
+    <h1>k-9-Axis</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="carritos.html">Carrito</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Productos</h2>
+
+    <div class="filtros">
+      <!-- ✅ onClick usa funciones globales -->
+      <button onclick="filtrar('todos')">Todos</button>
+      <button onclick="filtrar('macho')">Collares Macho</button>
+      <button onclick="filtrar('hembra')">Collares Hembra</button>
+    </div>
+
+    <div class="productos">
+      <div class="producto macho">
+        <img src="img/collax3.jpg" alt="Collar GPS Macho 1" style="width:100%; border-radius:8px; margin-top:10px;" />
+        <h3>Collar GPS Macho 1</h3>
+        <p>s/. 120</p>
+        <button onclick="agregarAlCarrito('Collar GPS Macho 1', 50)">Añadir</button>
+      </div>
+
+      <div class="producto hembra">
+        <img src="img/collax4.jpg" alt="Collar GPS Hembra 1" style="width:100%; border-radius:8px; margin-top:10px;" />
+        <h3>Collargps Hembra 1</h3>
+        <p>s/.110</p>
+        <button onclick="agregarAlCarrito('Collar GPS Hembra 1', 55)">Añadir</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
+    <footer>
+        <p>&copy; 2025 k-9-Axis</p>
+    </footer>
